@@ -1,0 +1,1 @@
+export default function sitemap(){const base='https://direct-medical.net';const locales=['fr','en','ar'];const pages=['','modules','secteurs','parcours-patient','demo','contact'];return locales.flatMap(l=>pages.map(p=>({url:`${base}/${l}${p?`/${p}`:''}`,lastModified:new Date()})))}

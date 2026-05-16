@@ -1,0 +1,140 @@
+{
+  "nav": {
+    "modules": "Modules",
+    "sectors": "Sectors",
+    "journey": "Patient journey",
+    "demo": "Demo",
+    "contact": "Contact"
+  },
+  "cta": "Request a demo",
+  "home": {
+    "eyebrow": "Modular 360 healthcare ERP",
+    "title": "Unify the patient journey, operations and executive steering.",
+    "lead": "DMA Solutions connects clinical care, administration, billing, inventory, HR and management in one premium platform for medical practices, pharmacies, clinics, laboratories, hospitals and insurance organizations.",
+    "primary": "Book a demo",
+    "secondary": "Explore modules",
+    "stats": [
+      [
+        "360°",
+        "vision globale en temps réel"
+      ],
+      [
+        "Modulaire",
+        "déploiement par briques"
+      ],
+      [
+        "Patient app",
+        "interface patient connectée"
+      ]
+    ],
+    "problemTitle": "Healthcare information should no longer be fragmented.",
+    "problemText": "In many facilities, medical records, billing, HR and inventory live in separate systems. DMA Solutions turns these silos into one reliable, actionable flow for every team.",
+    "legoTitle": "An ERP built like medical LEGO.",
+    "legoText": "Each brick is a functional module. Activate what you need, then add more bricks without breaking the existing setup. A clinical action can automatically feed billing, inventory, dashboards and quality workflows.",
+    "bricks": [
+      "Accueil & admissions",
+      "Dossier médical",
+      "Facturation & caisse",
+      "Pilotage direction",
+      "Ressources humaines",
+      "Stocks & pharmacie",
+      "Laboratoire",
+      "Qualité & conformité"
+    ],
+    "rolesTitle": "A dedicated path for each user, connected to everyone else.",
+    "rolesText": "Reception, doctors, lab teams, pharmacy, finance, inventory managers and executives do not need the same screen or workflow. Each user works in their own context, while every action updates the data relevant to other roles.",
+    "trust": "Trusted by",
+    "modulesTitle": "Key DMA Solutions modules",
+    "modulesSub": "A SEO-first structure designed to explain business value and operational use cases clearly.",
+    "cards": [
+      [
+        "Parcours patient",
+        "De l’enregistrement à la sortie : admission, file d’attente, consultation, examens, prescriptions, hospitalisation et clôture."
+      ],
+      [
+        "Médical & soins",
+        "Dossier patient, antécédents, actes, observations, comptes rendus, prescriptions et coordination pluridisciplinaire."
+      ],
+      [
+        "Finance & facturation",
+        "Devis, factures, caisse, tiers payant, assurance, recouvrement, reporting financier et traçabilité."
+      ],
+      [
+        "Stocks & pharmacie",
+        "Mouvements, alertes, lots, péremptions, demandes internes, approvisionnement et consommation par service."
+      ],
+      [
+        "RH & planning",
+        "Gestion des équipes, permissions, plannings, présence, affectations et suivi opérationnel."
+      ],
+      [
+        "Décisionnel",
+        "Tableaux de bord temps réel pour suivre activité, revenus, charges, performance médicale et qualité."
+      ]
+    ]
+  },
+  "modules": {
+    "title": "Healthcare ERP modules",
+    "lead": "A complete suite to digitalize every function of a healthcare organization.",
+    "items": [
+      "Reception, patient identity, appointments, admission and orientation",
+      "Electronic medical record, procedures, prescriptions and reports",
+      "Laboratory requests, samples, results and validation",
+      "Billing, cash desk, insurance, third-party payment and collection",
+      "Inventory, pharmacy, batches, expiry dates and purchasing",
+      "HR, roles, permissions, scheduling and attendance",
+      "Quality, compliance, traceability and performance indicators",
+      "Patient app: appointments, documents, notifications and follow-up"
+    ]
+  },
+  "sectors": {
+    "title": "ERP for practices, clinics, hospitals, laboratories, pharmacies and insurance",
+    "lead": "DMA Solutions adapts to the size, workflows and priorities of every healthcare organization.",
+    "items": [
+      [
+        "Medical practice",
+        "Scheduling, consultation, patient record, prescription, simple billing and follow-up."
+      ],
+      [
+        "Clinic",
+        "Admission, emergency, hospitalization, functional departments, cash desk, insurance, stock and management."
+      ],
+      [
+        "Hospital",
+        "Multi-department journeys, governance, reporting, central pharmacy, quality and global steering."
+      ],
+      [
+        "Laboratory",
+        "Requests, samples, results, validation, traceability and patient communication."
+      ],
+      [
+        "Pharmacy",
+        "Stock, sales, prescriptions, batches, expiry dates, cash desk and reporting."
+      ],
+      [
+        "Insurance",
+        "Coverage, agreements, validation, reconciliation and case tracking."
+      ]
+    ]
+  },
+  "journey": {
+    "title": "End-to-end digital patient journey",
+    "lead": "Every step is connected to the next to reduce duplicate entry, improve data quality and accelerate decisions.",
+    "steps": [
+      "Appointment booking or walk-in arrival",
+      "Administrative registration and identity check",
+      "Orientation to consultation, laboratory or the right service",
+      "Medical consultation, procedures, prescriptions and exam requests",
+      "Billing, insurance, cash desk and financial follow-up",
+      "Discharge, documents, notifications and continuity through the patient app"
+    ]
+  },
+  "demo": {
+    "title": "Request a DMA Solutions demo",
+    "lead": "Tell us about your organization, priority modules and constraints. We will prepare a demonstration scenario adapted to your field reality."
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Let’s discuss your healthcare digitalization project."
+  }
+}
