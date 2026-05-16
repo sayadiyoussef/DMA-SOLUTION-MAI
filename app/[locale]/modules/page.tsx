@@ -1,2 +1,2 @@
-import { getDictionary } from '@/dictionaries';
+import { getDictionary } from '../../../dictionaries';
 export default async function Page({params}:{params:{locale:string}}){const d=await getDictionary(params.locale);return <main className="content"><section className="container pageHero"><h1>{d.modules.title}</h1><p className="lead">{d.modules.lead}</p></section><section className="container grid3">{d.modules.items.map((x:string)=><article className="card" key={x}><h3>{x}</h3><p>Module activable selon votre périmètre, interconnecté avec les autres briques DMA Solutions.</p></article>)}</section></main>}
