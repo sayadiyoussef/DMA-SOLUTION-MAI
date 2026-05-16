@@ -1,0 +1,3 @@
+import { getDictionary } from '../../../dictionaries';
+import Link from 'next/link';
+export default async function Page({params}:{params:{locale:string}}){const d=await getDictionary(params.locale);return <main className="content"><section className="container pageHero"><span className="eyebrow">Pages piliers SEO</span><h1>{d.solutions.title}</h1><p className="lead">{d.solutions.lead}</p></section><section className="container grid3">{d.solutions.items.map((x:any)=><article className="card" key={x[0]}><h3>{x[0]}</h3><p>{x[1]}</p></article>)}</section><section className="container section center"><Link className="btn" href={`/${params.locale}/demo`}>Demander une démonstration</Link></section></main>}

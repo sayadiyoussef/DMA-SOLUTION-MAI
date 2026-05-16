@@ -1,0 +1,2 @@
+import { getDictionary } from '../../../dictionaries';
+export default async function Page({params}:{params:{locale:string}}){const d=await getDictionary(params.locale);return <main className="content"><section className="container pageHero"><span className="eyebrow">Fonctionnalités ERP santé</span><h1>{d.features.title}</h1><p className="lead">{d.features.lead}</p></section><section className="container grid3">{d.features.items.map((x:any)=><article className="card" key={x[0]}><h3>{x[0]}</h3><p>{x[1]}</p></article>)}</section></main>}

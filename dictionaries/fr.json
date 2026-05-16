@@ -1,1 +1,149 @@
-{"nav":{"modules":"Modules","sectors":"Secteurs","journey":"Parcours patient","demo":"Démo","contact":"Contact"},"cta":"Demander une démo","home":{"eyebrow":"ERP médical 360 modulaire","title":"Unifiez le parcours patient, la gestion et le pilotage.","lead":"DMA Solutions connecte le médical, l’administratif, la facturation, les stocks, les ressources humaines et la direction dans une seule plateforme premium adaptée aux cabinets, officines, cliniques, laboratoires, hôpitaux et assurances.","primary":"Planifier une démonstration","secondary":"Explorer les modules","stats":[["360°","vision globale en temps réel"],["Modulaire","déploiement par briques"],["Patient app","interface patient connectée"]],"problemTitle":"L’information de santé ne doit plus être fragmentée.","problemText":"Dans beaucoup d’établissements, le dossier médical, la facturation, les ressources humaines et les stocks vivent dans des systèmes séparés. DMA Solutions transforme ces silos en un flux unique, fiable et exploitable pour chaque équipe.","legoTitle":"Un ERP construit comme un LEGO médical.","legoText":"Chaque brique représente un module fonctionnel. Vous activez uniquement ce dont vous avez besoin, puis vous ajoutez de nouvelles briques sans casser l’existant. Lorsqu’une action médicale est réalisée, elle alimente automatiquement la facturation, le stock, les tableaux de bord et la qualité.","bricks":["Accueil & admissions","Dossier médical","Facturation & caisse","Pilotage direction","Ressources humaines","Stocks & pharmacie","Laboratoire","Qualité & conformité"],"rolesTitle":"Un circuit dédié pour chaque utilisateur, connecté à tous les autres.","rolesText":"L’hôtesse d’accueil, le médecin, le biologiste, le pharmacien, le financier, le gestionnaire de stock et la direction n’ont pas le même écran ni le même parcours. Chacun travaille dans son registre, mais chaque intervention met à jour les données utiles aux autres métiers.","trust":"Ils nous font confiance","modulesTitle":"Modules clés de DMA Solutions","modulesSub":"Une architecture SEO-first, pensée pour présenter clairement les bénéfices métiers et les cas d’usage.","cards":[["Parcours patient","De l’enregistrement à la sortie : admission, file d’attente, consultation, examens, prescriptions, hospitalisation et clôture."],["Médical & soins","Dossier patient, antécédents, actes, observations, comptes rendus, prescriptions et coordination pluridisciplinaire."],["Finance & facturation","Devis, factures, caisse, tiers payant, assurance, recouvrement, reporting financier et traçabilité."],["Stocks & pharmacie","Mouvements, alertes, lots, péremptions, demandes internes, approvisionnement et consommation par service."],["RH & planning","Gestion des équipes, permissions, plannings, présence, affectations et suivi opérationnel."],["Décisionnel","Tableaux de bord temps réel pour suivre activité, revenus, charges, performance médicale et qualité."]]},"modules":{"title":"Modules ERP médical","lead":"Une suite complète pour digitaliser chaque fonction d’un établissement de santé.","items":["Accueil, identification patient, rendez-vous, admission et orientation","Dossier médical informatisé, actes, prescriptions et comptes rendus","Laboratoire, demandes d’analyses, résultats et validation","Facturation, caisse, assurance, tiers payant et recouvrement","Gestion des stocks, pharmacie, lots, péremptions et achats","Ressources humaines, rôles, autorisations, planning et présence","Qualité, conformité, traçabilité et indicateurs de performance","Application patient : rendez-vous, documents, notifications et suivi"]},"sectors":{"title":"ERP pour cabinets, cliniques, hôpitaux, laboratoires, officines et assurances","lead":"DMA Solutions s’adapte à la taille, aux flux et aux priorités de chaque organisation de santé.","items":[["Cabinet médical","Agenda, consultation, dossier patient, prescription, facturation simple et suivi patient."],["Clinique","Admission, urgences, hospitalisation, blocs fonctionnels, caisse, assurance, stock et direction."],["Hôpital","Parcours multi-services, gouvernance, reporting, pharmacie centrale, qualité et pilotage global."],["Laboratoire","Demandes, prélèvements, résultats, validation, traçabilité et communication patient."],["Officine","Stock, ventes, ordonnances, lots, péremptions, caisse et reporting."],["Assurance","Prise en charge, conventions, validation, rapprochement et suivi des dossiers."]]},"journey":{"title":"Parcours patient digitalisé de bout en bout","lead":"Chaque étape est reliée à la suivante pour réduire les ressaisies, fiabiliser les données et accélérer les décisions.","steps":["Prise de rendez-vous ou arrivée spontanée","Enregistrement administratif et identification","Orientation vers consultation, laboratoire ou service concerné","Consultation médicale, actes, prescriptions et demandes d’examens","Facturation, assurance, caisse et suivi financier","Sortie, documents, notifications et continuité via l’application patient"]},"demo":{"title":"Demander une démonstration DMA Solutions","lead":"Présentez votre organisation, vos modules prioritaires et vos contraintes. Nous préparons un scénario de démonstration adapté à votre réalité terrain."},"contact":{"title":"Contact","lead":"Parlons de votre projet de digitalisation médicale."}}
+{
+  "nav": {
+    "solutions": "Solutions",
+    "modules": "Modules",
+    "features": "Fonctionnalités",
+    "sectors": "Secteurs",
+    "resources": "Ressources",
+    "demo": "Démo",
+    "contact": "Contact"
+  },
+  "cta": "Demander une démonstration",
+  "home": {
+    "eyebrow": "ERP médical modulaire 360°",
+    "title": "DMA Solutions, l’ERP médical modulaire 360° pour piloter votre établissement de santé",
+    "lead": "DMA Solutions unifie le parcours patient, l’activité médicale, la facturation, les assurances, les ressources humaines, les stocks, la pharmacie et le pilotage décisionnel dans une seule plateforme adaptée aux établissements de santé.",
+    "primary": "Demander une démonstration",
+    "secondary": "Explorer les modules",
+    "stats": [
+      ["360°", "parcours patient, gestion et pilotage"],
+      ["Modulaire", "activation progressive par briques"],
+      ["Temps réel", "données fiables pour décider"]
+    ],
+    "problemTitle": "Unifier la gestion médicale, financière et opérationnelle : un enjeu majeur",
+    "problemText": "Dans de nombreux cabinets médicaux, cliniques et hôpitaux, les systèmes d’information restent fragmentés. Le médical est géré dans un logiciel, la facturation dans un autre, les ressources humaines dans un troisième outil. Résultat : perte de temps, incohérences de données, vision globale limitée et prise de décision plus complexe pour la direction.",
+    "solutionTitle": "DMA Solutions : un ERP médical pensé pour la réalité du terrain",
+    "solutionText": "DMA Solutions centralise et connecte l’ensemble des activités d’un établissement de santé, quelle que soit sa taille ou sa spécialité. La plateforme couvre le parcours patient, l’activité médicale, la facturation, les assurances, les ressources humaines, les stocks, la pharmacie et le pilotage stratégique.",
+    "legoTitle": "Un ERP médical modulaire basé sur une architecture en briques",
+    "legoText": "Chaque fonctionnalité est conçue comme une brique indépendante, activable selon vos besoins. Chaque brique s’imbrique avec les autres : une action médicale peut alimenter automatiquement la facturation, le stock et les indicateurs décisionnels, sans rupture entre le soin, la gestion et le pilotage.",
+    "bricks": [
+      "Parcours patient",
+      "Consultation médicale",
+      "Chirurgie",
+      "Hospitalisation",
+      "Facturation",
+      "Ressources humaines",
+      "Stocks & pharmacie",
+      "Tableaux de bord"
+    ],
+    "journeyTitle": "Une gestion complète du parcours patient, de l’admission à la sortie",
+    "journeyText": "Toutes les informations sont centralisées dans un dossier patient unique, sécurisé et traçable, depuis l’enregistrement jusqu’au suivi après sortie.",
+    "journeySteps": [
+      "Enregistrement et admission",
+      "Consultation médicale",
+      "Examens de laboratoire et d’imagerie",
+      "Hospitalisation et soins",
+      "Facturation et assurances",
+      "Sortie et suivi patient"
+    ],
+    "modulesTitle": "Des modules métiers conçus pour chaque activité de santé",
+    "modulesSub": "Chaque module répond à un besoin métier précis tout en restant connecté au reste de l’ERP santé.",
+    "cards": [
+      ["Gestion du patient", "Dossier patient centralisé, historique médical, documents, prescriptions, examens et traçabilité complète."],
+      ["Activité médicale", "Consultations, soins infirmiers, chirurgie, hospitalisation et spécialités médicales."],
+      ["Facturation et assurances", "Facturation liée aux actes médicaux, gestion des assurances, suivi des paiements et comptabilité intégrée."],
+      ["Stocks et pharmacie", "Gestion des médicaments et consommables, traçabilité par lot, alertes de rupture et liaison avec l’activité médicale."],
+      ["Ressources humaines", "Gestion du personnel médical et administratif, plannings, affectations et suivi de l’activité."],
+      ["Pilotage et reporting", "Tableaux de bord en temps réel, indicateurs médicaux et financiers, aide à la décision stratégique."]
+    ],
+    "sectorsTitle": "Un ERP santé adapté à tous les établissements médicaux",
+    "sectorsText": "DMA Solutions s’adresse aux hôpitaux, cliniques, cabinets médicaux, centres spécialisés, laboratoires, officines et pharmacies. Chaque organisation bénéficie d’un ERP santé sur mesure, évolutif et scalable.",
+    "patientAppTitle": "Une application patient intégrée pour une meilleure expérience de soins",
+    "patientAppText": "L’interface patient facilite la prise et le suivi des rendez-vous, l’accès aux résultats, la consultation de l’historique médical et la communication avec l’établissement.",
+    "finalTitle": "DMA Solutions, le choix d’un ERP médical fiable, modulaire et évolutif",
+    "finalText": "La solution aide les établissements de santé à gagner en efficacité, fiabiliser leurs données, piloter leur activité en temps réel et accompagner leur croissance sereinement.",
+    "trust": "Ils nous font confiance"
+  },
+  "modules": {
+    "title": "Modules ERP médical DMA Solutions",
+    "lead": "Une suite modulaire pour digitaliser les fonctions clés d’un établissement de santé sans multiplier les logiciels isolés.",
+    "items": [
+      ["Parcours patient", "Admission, orientation, consultation, examens, hospitalisation, facturation, sortie et suivi."],
+      ["Dossier médical", "Données médicales centralisées, historique, documents, prescriptions, comptes rendus et traçabilité."],
+      ["Consultation & soins", "Actes médicaux, observations, soins infirmiers, demandes d’examens et coordination des équipes."],
+      ["Hospitalisation", "Suivi des séjours, services, lits, soins, prescriptions et mouvements patient."],
+      ["Facturation & assurances", "Factures liées aux actes, tiers payant, conventions, paiements, recouvrement et comptabilité."],
+      ["Stocks & pharmacie", "Médicaments, consommables, lots, péremptions, alertes de rupture et approvisionnement."],
+      ["Ressources humaines", "Personnel médical et administratif, rôles, plannings, affectations et suivi opérationnel."],
+      ["Pilotage & reporting", "Indicateurs en temps réel, tableaux de bord médicaux, financiers et décisionnels."],
+      ["Application patient", "Rendez-vous, résultats, historique médical, documents et communication avec l’établissement."]
+    ]
+  },
+  "features": {
+    "title": "Fonctionnalités clés de l’ERP santé DMA Solutions",
+    "lead": "Une plateforme conçue pour connecter les équipes, sécuriser les données et donner une vision fiable de l’activité.",
+    "items": [
+      ["Modularité", "Activez uniquement les briques nécessaires, puis faites évoluer votre périmètre sans repartir de zéro."],
+      ["Sécurité & conformité", "Centralisation, droits d’accès, traçabilité et protection des données sensibles de santé."],
+      ["Interopérabilité", "Connexion des flux médicaux, administratifs et financiers pour éviter les doubles saisies."],
+      ["Tableaux de bord", "Indicateurs opérationnels, médicaux et financiers pour piloter en temps réel."],
+      ["Mobilité", "Accès simplifié aux informations utiles pour les équipes et les patients selon leurs droits."],
+      ["Expérience patient", "Interface patient pour améliorer la relation avec l’établissement et fluidifier le suivi."]
+    ]
+  },
+  "sectors": {
+    "title": "ERP pour cabinets, cliniques, hôpitaux, laboratoires, officines et assurances",
+    "lead": "DMA Solutions s’adapte aux flux, contraintes et priorités de chaque organisation de santé.",
+    "items": [
+      ["Cabinets médicaux", "Agenda, consultation, dossier patient, prescriptions, facturation simple et suivi patient."],
+      ["Cliniques privées", "Admission, urgences, hospitalisation, chirurgie, caisse, assurances, stock et direction."],
+      ["Hôpitaux", "Parcours multi-services, gouvernance, reporting, pharmacie centrale, qualité et pilotage global."],
+      ["Laboratoires", "Demandes, prélèvements, résultats, validation, traçabilité et communication patient."],
+      ["Officines et pharmacies", "Stock, ventes, ordonnances, lots, péremptions, caisse et reporting."],
+      ["Assurances", "Prise en charge, conventions, validation, rapprochement et suivi des dossiers."]
+    ]
+  },
+  "resources": {
+    "title": "Ressources sur l’ERP médical et le système d’information de santé",
+    "lead": "Des contenus pour comprendre, comparer et déployer un ERP médical modulaire 360°.",
+    "items": [
+      ["Guide ERP médical", "Comprendre les critères de choix d’un ERP santé pour cliniques et hôpitaux."],
+      ["Guide parcours patient", "Identifier les étapes clés à digitaliser de l’admission à la sortie."],
+      ["Blog santé & SIH", "Articles sur la gestion hospitalière, la donnée médicale et le pilotage décisionnel."],
+      ["Cas clients", "Exemples d’usage par type d’établissement et par module métier."]
+    ]
+  },
+  "journey": {
+    "title": "Logiciel parcours patient : digitaliser de l’admission à la sortie",
+    "lead": "DMA Solutions relie chaque étape du parcours patient aux données administratives, médicales, financières et décisionnelles.",
+    "steps": [
+      "Prise de rendez-vous ou arrivée spontanée",
+      "Enregistrement administratif et identification",
+      "Orientation vers consultation, laboratoire ou service concerné",
+      "Consultation médicale, actes, prescriptions et demandes d’examens",
+      "Examens, résultats, validation et partage sécurisé",
+      "Hospitalisation, soins, suivi et coordination des équipes",
+      "Facturation, assurance, caisse et suivi financier",
+      "Sortie, documents, notifications et continuité via l’application patient"
+    ]
+  },
+  "solutions": {
+    "title": "Solutions ERP santé par besoin métier",
+    "lead": "Des pages piliers SEO pour adresser les requêtes fortes : ERP médical, logiciel de gestion clinique, système d’information hospitalier, logiciel parcours patient et ERP santé modulaire.",
+    "items": [
+      ["ERP médical", "Centraliser le soin, la gestion et le pilotage dans une seule plateforme."],
+      ["Logiciel de gestion clinique", "Fluidifier les admissions, consultations, actes, facturation et assurances."],
+      ["Système d’information hospitalier", "Connecter les services, sécuriser la donnée et suivre l’activité en temps réel."],
+      ["Logiciel parcours patient", "Suivre chaque étape de l’admission à la sortie avec un dossier unique."],
+      ["ERP santé modulaire", "Déployer par briques selon la taille, les priorités et l’évolution de l’établissement."]
+    ]
+  },
+  "demo": {
+    "title": "Demander une démonstration DMA Solutions",
+    "lead": "Présentez votre établissement, vos modules prioritaires et vos contraintes. Nous préparons un scénario adapté à votre réalité terrain."
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Parlons de votre projet de digitalisation médicale."
+  }
+}
